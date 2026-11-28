@@ -1,0 +1,72 @@
+alert_title_alert: Thông báo
+alert_accesstoken_empty: Access token là rỗng
+alert_username_empty: Username không thể rỗng
+alert_username_invalid: Username không hợp lệ, tài khoản có tối thiểu 6 ký tự và không chứa ký tự đặc biệt
+alert_password_empty: Mật khẩu không thể rỗng
+alert_password_invalid: Mật khẩu không hợp lệ, mật khẩu có tối thiểu 8 ký tự
+alert_password_easy: Mật khẩu quá đơn giản
+alert_password_not_match: Mật khẩu không khớp
+alert_email_empty: Email không thể rỗng
+alert_email_invalid: Email Không hợp lệ
+alert_username_not_linked: Tài khoản này không thể liên kết
+alert_facebook_error_data: Lỗi đăng nhập Facebook
+alert_google_error_data: Lỗi đăng nhập Google
+alert_disagree: Bạn không thể tạo tài khoản khi chưa đồng ý với chính sách của chúng tôi
+alert_birthday_empty: Vui lòng nhập ngày sinh của bạn
+alert_birthday_error: Ngày sinh không hợp lệ, vui lòng kiểm tra và thử lại
+alert_birthday_adult_error: Bạn chưa đủ 18 tuổi để tham gia trò chơi
+txt_username: Tài Khoản
+txt_email: Địa chỉ Email
+txt_name: Họ Tên
+txt_username_email: Tài Khoản hoặc Email
+txt_password: Mật Khẩu
+txt_new_password: Mật Khẩu Mới
+txt_new_repassword: Nhập lại mật khẩu
+txt_logout: Đăng xuất
+txt_link_account: Liên Kết
+txt_welcome: Xin chào
+txt_forgot: Quên mật khẩu
+txt_forgot_question: Quên mật khẩu?
+txt_login: Đăng nhập
+txt_sign_up: Đăng ký
+txt_register: Đăng ký
+txt_signup: Đăng ký
+txt_send: Gửi
+txt_send_request: Gửi yêu cầu
+txt_phoneactivate_account: Kích hoạt tài khoản
+txt_enter_game: Vào Trò Chơi
+txt_policy: Tôi đồng ý với <a target="_blank" class="cBlue btn-goto-privacy" style="color:blue">Điều khoản và Chính sách</a>
+txt_switch_account: Đổi Tài Khoản
+txt_please_link: Vui lòng chọn cách liên kết tài khoản
+txt_login_other: Đăng nhập bằng tài khoản khác
+txt_send_otp: Gửi OTP
+txt_phonenumber: Số Điện Thoại
+txt_otp_input: Mã OTP
+txt_close: Đóng
+alert_password_minlen_error: Mật khẩu không hợp lệ, Mật khẩu phải có tối thiểu 8 ký tự
+pay_01: Khởi tạo thanh toán không thành công
+alert_sign_in_missing: Vui lòng đăng nhập
+alert_network_error: Lỗi kết nối mạng, vui lòng kiểm tra và thử lại
+alert_data_error: Lỗi dữ liệu gửi đến máy chủ
+alert_data_response_error: Lỗi dữ liệu phản hồi
+alert_request_sign: Lỗi chữ ký
+alert_client_id_empty: Client id không tồn tại
+alert_phone_empty: Vui lòng nhập số điện thoại
+alert_phone_invalid: Số điện thoại không hợp lệ
+alert_otp_empty: Vui lòng nhập mã OTP
+alert_otp_invalid: Mã OTP không đúng
+
+alert_billing_empty: Vui lòng điền thông tin thanh toán
+alert_billing_connect_success: Kết nối cổng thanh toán thành công
+alert_billing_connect_fail: Kết nối cổng thanh toán thành công
+alert_billing_before_purchase_failed: Khởi tạo thanh toán cổng thất bại
+alert_billing_purchase_success: Thanh toán thành công
+alert_billing_purchase_failed: Thanh toán thất bại
+alert_remove_token_failed: Lỗi trong quá trình xử lý, vui lòng thử lại
+alert_quick_binded: Bạn đã liên kết tài khoản chơi nhanh, hãy đăng nhập với tài khoản đã liên kết
+alert_system_busy: Hệ thống bận, vui lòng thử lại sau
+alert_delete_title: XÁC NHẬN XÓA TÀI KHOẢN
+alert_delete_description: Bạn có chắc chắn muốn xóa tài khoản không? Hành động này sẽ xóa vĩnh viễn tất cả dữ liệu của bạn, bao gồm trình chơi, vật phẩm và thông tin liên quan. Sau khi xóa, tài khoản của bạn sẽ bị khóa và chờ xác minh cho việc xóa tài khoản.\nNhấn 'Xác nhận' để tiếp tục hoặc 'Hủy' để quay lại.
+alert_un_del: Chức năng xoá tài khoản đang tạm đóng.
+alert_delete_success: Gửi yêu cầu xoá tài khoản thành công, hệ thống sẽ xử lý sau ít phút
+alert_remove: Xác nhận xoá tài khoản

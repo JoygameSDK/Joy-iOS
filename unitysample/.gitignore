@@ -1,0 +1,20 @@
+# Ignore everything
+.DS_Store
+/*
+
+# Keep Unity source folders
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/docs/
+
+!/Assets/**
+!/Packages/**
+!/ProjectSettings/**
+!/docs/**
+
+# Keep root files
+!/.gitignore
+!/README.md
+!/demo.mp4
+.DS_Store

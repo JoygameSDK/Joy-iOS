@@ -1,0 +1,500 @@
+<!doctype html>
+<html>
+   <head>
+      <meta charset='utf-8'>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+      <title>Login Form</title>
+      <link href='bootstrap.min.css' rel='stylesheet'>
+      <link href='all.css' rel='stylesheet'>
+      <script type="text/javascript" src="jquery-3.7.1.slim.min.js"></script>
+      <link href='main.css' rel='stylesheet'>
+   </head>
+   <body class='' id='form-container-full'>
+      <div class="loading-wrapper">    
+         <div class="loading-overlay">
+             <div class="loading-container">
+                 <i class="fas fa-spinner"></i>
+                 <div class="loading-text"></div>
+             </div>
+         </div>
+      </div>
+
+      <div class="container-full form-wrapper login-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">
+               <div class="panel border bg-white" id="frm-login">
+                  <div class="panel-heading">
+                    <h5 class="p-2 pt-3 trans txt_login">Login</h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3">
+                     <form onsubmit="return false;" action="#">
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="far fa-user p-2"></span> 
+                              <input type="text" autocomplete="off" class="trans txt_email" placeholder="Email" name="email">
+                           </div>
+                        </div>
+                        <div class="form-group mb-1">
+                           <div class="input-field"> 
+                              <span class="fas fa-lock px-2"></span> 
+                              <input type="password" placeholder="Enter your Password" class="inp-password trans txt_password" name="password">
+                              <button type="button" class="btn bg-white text-muted btn-no-padding"> 
+                                 <span class="far fa-eye-slash"></span> 
+                              </button> 
+                           </div>
+                        </div>
+                        <div class="form-inline" style="font-size: 15px;">
+                           <div class="text-left flex-fill ">
+                             <a id="sign-up-link" href="#" class="trans txt_sign_up">Sign up</a>
+                           </div>
+                           <div class="text-right flex-fill ">
+                               <a href="#" id="forgot-link" class="trans txt_forgot_question">Forgot password?</a> 
+                           </div>
+                        </div>
+                        <div class="btn-send-login btn btn-primary btn-block mt-2 trans txt_login">Login</div>
+                     </form>
+                  </div>
+                  <div class="mx-3">
+                     <div class="text-center pt-2 social-wrap">
+                        <a network="apple-login" target="_blank" class="btn-social-login social-btn social-apple_show-btn px-2">
+                           <img src="icon-apple1.png" alt="">
+                        </a> 
+                        <a network="fb-login"  target="_blank" class="btn-social-login social-btn social-fb_show-btn px-2">
+                           <img src="icon-fb1.png" alt="">
+                        </a> 
+                        <a network="gg-login"  target="_blank" class="btn-social-login social-btn social-gg_show-btn px-2">
+                           <img src="icon-gg1.png" alt="">
+                        </a> 
+                        <a network="playnow-login" target="_blank" class="btn-social-login social-btn social-quick_show-btn px-2">
+                           <img src="icon-play1.png" alt="">
+                        </a> 
+                     </div>
+                     <div class="mt-2 form-group check--radio justify-content-center d-flex">
+                        <input type="checkbox" id="agreeLogin--policy" checked value="on" name="login-policy" style="display: none;" tabindex="0">
+                        <label class="lbl-policy" for="agreeLogin--policy">
+                        </label>
+                        <span class="lbl-policy trans txt_policy">
+                            Tôi đồng ý với
+                            <a target="_blank" class="cBlue btn-goto-privacy" tabindex="0">chính sách bảo mật thông tin.</a>
+                        </span>
+                     </div>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+
+      <div class="container-full form-wrapper signup-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">               
+               <div class="panel border bg-white pb-3">
+                  <div class="panel-heading position-relative">
+                    <h5 class="p-2 pt-3"><span id="back-to-login" class="back-to-login text-left fa fa-angle-left"></span><span class="trans txt_register">Register</span></h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form onsubmit="return false;" id="frm-register">
+                        <div class="form-group" style="display: none;">
+                           <div class="input-field"> 
+                              <span class="far fa-user p-2"></span> 
+                              <input type="text" placeholder="Name" name="name" class="trans txt_name">
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="far fa-envelope p-2"></span> 
+                              <input type="text" placeholder="Email" name="email" class="trans txt_email">
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="fas fa-lock p-2"></span> 
+                              <input type="password" placeholder="Create Password" name="password" class="inp-password trans txt_new_password">
+                              <button type="button" class="btn bg-white text-muted btn-no-padding"> 
+                                 <span class="far fa-eye-slash"></span> 
+                              </button>
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="fas fa-lock p-2"></span> 
+                              <input type="password" placeholder="Retype Password" name="repassword" class="inp-password trans txt_new_repassword">
+                              <button type="button" class="btn bg-white text-muted btn-no-padding"> 
+                                 <span class="far fa-eye-slash"></span> 
+                              </button>
+                           </div>
+                        </div>
+                        <div class="mt-2 form-group check--radio justify-content-center d-flex">
+                           <input type="checkbox" id="agreeRegister--policy" checked value="on" name="register-policy" style="display: none;" tabindex="0">
+                           <label class="lbl-policy" for="agreeRegister--policy">
+                           </label>
+                           <span class="lbl-policy trans txt_policy">
+                               Tôi đồng ý với
+                               <a target="_blank" class="cBlue btn-goto-privacy" tabindex="0">chính sách bảo mật thông tin.</a>
+                           </span>
+                        </div>
+                        <div class="btn btn-primary btn-block mt-2 trans txt_sign_up btn-send-register">Sign Up</div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper forgot-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">               
+               <div class="panel border bg-white">
+                  <div class="panel-heading position-relative">
+                    <h5 class="p-2 pt-3"><span id="back-to-login-forgot2" class="back-to-login text-left fa fa-angle-left"></span>
+                        <span class="trans txt_forgot">Forgot Password</span>
+                    </h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-3">
+                     <form onsubmit="return false;" id="frm-forgot">
+                        <div class="form-group pt-4">
+                           <div class="input-field"> 
+                              <span class="far fa-user p-2"></span> 
+                              <input type="text" placeholder="Email" name="email" class="trans txt_email">
+                           </div>
+                        </div>
+                        <div class="btn btn-primary btn-block mt-2 trans txt_send_request btn-request-password">Send Request</div>
+                     </form>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper link-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">               
+               <div class="panel border bg-white pb-3">
+                  <div class="panel-heading position-relative">
+                    <h5 class="p-2 pt-3">
+                     <span class="trans txt_link_account">Link Account</span>
+                     <span id="back-to-close" class="back-to-close back-to-close-link-account text-right fa fa-times-circle"></span></h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form onsubmit="return false;" id="frm-link">
+                        <div class="form-group" style="display: none;">
+                           <div class="input-field"> 
+                              <span class="far fa-user p-2"></span> 
+                              <input type="text" placeholder="Name" name="name" class="trans txt_name">
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="far fa-envelope p-2"></span> 
+                              <input type="text" placeholder="Email" name="email" class="trans txt_email">
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="fas fa-lock p-2"></span> 
+                              <input type="password" placeholder="Create Password" name="password" class="inp-password trans txt_new_password">
+                              <button type="button" class="btn bg-white text-muted btn-no-padding"> 
+                                 <span class="far fa-eye-slash"></span> 
+                              </button>
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field"> 
+                              <span class="fas fa-lock p-2"></span> 
+                              <input type="password" placeholder="Retype Password" name="repassword" class="inp-password trans txt_new_repassword">
+                              <button type="button" class="btn bg-white text-muted btn-no-padding"> 
+                                 <span class="far fa-eye-slash"></span> 
+                              </button>
+                           </div>
+                        </div>
+                        <div class="mt-2 form-group check--radio justify-content-center d-flex">
+                           <input type="checkbox" id="agreeLinkAccount--policy" checked value="on" name="link-policy" style="display: none;" tabindex="0">
+                           <label class="lbl-policy" for="agreeLinkAccount--policy">
+                           </label>
+                           <span class="lbl-policy trans txt_policy">
+                               Tôi đồng ý với
+                               <a target="_blank" class="cBlue btn-goto-privacy" tabindex="0">chính sách bảo mật thông tin.</a>
+                           </span>
+                        </div>
+                        <div class="btn btn-primary btn-block mt-2 trans txt_send_request btn-request-link-account">Send Request</div>
+                     </form>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper switch-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">               
+               <div class="panel border bg-white pb-3">
+                  <div class="panel-heading position-relative">
+                    <h5 class="p-2 pt-3">
+                        <span class=" trans txt_switch_account">Switch Account</span>
+                    </h5>
+                  </div>
+                  <div class="panel-body px-4 pr-3 pt-4">
+                     <form onsubmit="return false;" id="frm-switch">
+                        <div class="form-group">
+                           <div class="form--input pr input-field" id="selectAcc">
+                              <div onclick="showSelect('dropdownSelect')" class="w100percent">
+                                    <select name="userid" class="input--to ish__select" id="ish__select">
+                                       <option value="0">Google****20@gmail.com 1</option>
+                                       <option value="0">Google****20@gmail.com 2</option>
+                                       <option value="0">Google****20@gmail.com 3</option>
+                                    </select>
+                              </div>
+                              <div class="dropdownSelect" id="dropdownSelect" style="display: none;">
+                                 <div class="dropdownIt">
+                                    <div onclick="selectAcc(0)">Google****20@gmail.com 1</div>                                        
+                                    <span class="removeItem"></span>
+                                </div>
+                                 <div class="dropdownIt">
+                                    <div onclick="selectAcc(0)">Google****20@gmail.com 2</div>
+                                    <span class="removeItem"></span>
+                                 </div>
+                                 <div class="dropdownIt">
+                                    <div onclick="selectAcc(0)">Google****20@gmail.com 3</div>
+                                    <span class="removeItem"></span>
+                                 </div>
+                              </div>
+                          </div>                           
+                        </div>
+                        <div class="">
+                           <div class="btn btn-primary btn-block mt-2 trans txt_enter_game btn-request-switch-account">Play Game</div>
+                        </div>
+                        <div class="pt-2 text-center">
+                           <button id="back-to-login-switch" class="btn cls-login-other trans txt_login_other">
+                              Đăng nhập bằng tài khoản khác
+                           </button>
+                        </div>
+                     </form>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper welcome-form">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">               
+               <div class="panel border bg-white pb-3 px-4 pt-3">
+                  <div class="panel-heading position-relative">
+                     <form onsubmit="return false;" id="frm-welcome" method="post" class="is-guess">
+                        <div class="step__head tCenter">
+                            <div class="name__step cBlack3 font_SFProDisplay">
+                                <span class="trans txt_welcome">Welcome</span>, <span class="d_txt_username">.</span>
+                            </div>
+                        </div>
+                        <div class="step__body text-center py-2 wrap-linkaccount">
+                            <div class="tCenter or--Login mt-3per  py-2">
+                                 <div class="line-break"></div>
+                                <div class="txt trans txt_please_link">Vui lòng liên kết tài khoản</div>
+                            </div>
+                            <div class="log--other__link d-flex justify-content-center jCenter mt-3per text-center">                                
+                                <a href="javascript:;" data-href="" class="btn-link-to-mail flex aCenter jCenter alink btn-tranY">
+                                    <img class="icon-link" src="icon-email.png" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form>
+                        <div class="btn btn-primary btn-block mt-2 trans txt_enter_game btn-goto-game">Enter Game</div>
+                        <div class="pt-2 text-center">
+                           <button class="btn cls-login-other trans txt_switch_account btn-goto-switch-page">
+                              Đổi tài khoản
+                           </button>
+                        </div>
+                     </form>
+                  </div>
+               </div> 
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper phoneactivate-form activation-form" data-attr="phone">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">
+               <div class="panel border bg-white">
+                  <div class="panel-heading position-relative">
+                     <h5 class="p-2 pt-3">
+                        <span class="trans txt_phoneactivate_account">Activate Your Account</span>
+                        <span id="back-to-close-active" class="back-to-close-active btn-back-to-close text-right fa fa-times-circle"></span>
+                     </h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form onsubmit="return false;" id="frm-phoneactivate">
+                        <div class="form-group text-center px-1 txt-nghidinh">
+                           Theo Nghị định 147/2024/NĐ-CP, người chơi cần xác thực số điện thoại khi tham gia trò chơi điện tử trên không gian mạng.
+                        </div>
+                        <div class="form-group mb-2">
+                           <div class="input-phone-otp">
+                              <div class="input-field">
+                                 <span class="far fa-user p-2"></span>
+                                 <input type="text" placeholder="Phone number" name="phone" class="txt_data_input trans txt_phonenumber">
+                              </div>
+                              <div class="box-otp-btn box-phone-otp-btn">
+                                 <span class="trans txt_send_otp btn-phone-otp btn-send-acitivate-otp">Gửi OTP</span>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-group">
+                              <div class="input-field col">
+                                 <span class="fas fa-lock p-2"></span> 
+                                 <input type="text" placeholder="OTP" name="phone_otp" class="trans txt_otp_input">
+                              </div>
+                           </div>
+                        </div>
+                        <div class="btn-send-acitivate btn-activation1 btn btn-primary btn-block mt-2 trans txt_send_request">Send Request</div>
+                        <div class="mt-1 text-center">
+                           <div class="p-0 btn cls-login-other trans txt_switch_account btn-goto-login">
+                              Đổi tài khoản
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper emailactivate-form activation-form" data-attr="email">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">
+               <div class="panel border bg-white pb-3">
+                  <div class="panel-heading position-relative">
+                     <h5 class="p-2 pt-3">
+                        <span class="trans txt_emailactivate_account">Activate Your Email</span>
+                        <span class="back-to-close text-right fa fa-times-circle"></span></h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form onsubmit="return false;" id="frm-emailactivate">
+                        <div class="form-group">
+                           <div class="input-group">
+                              <div class="input-field col">
+                                 <input type="text" placeholder="OTP" name="email_otp" class="txt_otp_input">
+                              </div>
+                              <div class="input-group-prepend">
+                                 <div class="input-field box-otp-btn">
+                                    <span class="trans txt_send_otp btn-send-otp btn_request_otp input-group-text">Gửi OTP</span>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="btn-activation btn btn-primary btn-block mt-2 trans txt_send_request">Send Request</div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="container-full form-wrapper passwordactivate-form activation-form" data-attr="password">
+         <div class="row">
+            <div class="offset-md-2 col-md-7 offset-md-3 wrap-boxes">
+               <div class="panel border bg-white pb-3">
+                  <div class="panel-heading position-relative">
+                     <h5 class="p-2 pt-3">
+                        <span id="back-to-login-forgot" class="back-to-login text-left fa fa-angle-left"></span>
+                        <span class="trans txt_forgot">Forgot Password</span>
+                     </h5>
+                  </div>
+                  <div class="panel-body pl-3 pr-3 pb-1">
+                     <form onsubmit="return false;" id="frm-passwordactivate">
+                        <div class="form-group">
+                           <div class="input-phone-otp">
+                              <div class="input-field">
+                                 <span class="far fa-user p-2"></span>
+                                 <input type="text" placeholder="OTP" name="email_otp" class="txt_otp_input">
+                              </div>
+                              <div class="box-otp-btn box-phone-otp-btn">
+                                 <span class="trans txt_send_otp btn-phone-otp btn_request_email_otp">Gửi OTP</span>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="form-group">
+                           <div class="input-field">
+                              <span class="fas fa-lock p-2"></span>
+                              <input type="hidden" name="email" class="">
+                              <input type="password" placeholder="New Password" name="new_password" class="inp-password txt_data_input trans txt_new_password">
+                           </div>
+                        </div>
+                        <div class="btn btn-primary btn-block mt-2 trans txt_send_request btn-request-verify-password">Send Request</div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <script>
+        var btnRegisId = {
+            "sign-up-link": "signup-active",
+            "back-to-login": "login-active",
+            "back-to-login-forgot": "login-active",
+            "back-to-login-forgot2": "login-active",
+            "back-to-login-switch": "login-active",
+            "forgot-link": "forgot-active",
+            "phoneactivate-link": "phoneactivate-active",
+            "emailactivate-link": "emailactivate-active",
+            "passwordactivate-link": "passwordactivate-active",
+        };
+        var trans = {
+            "placeholder" :{
+               "field": ["txt_username", "txt_username_email", "txt_password", "txt_new_password", "txt_new_repassword", "txt_email", "txt_send_otp", "txt_phonenumber", "txt_otp_input"],
+               "func": (className, val) => $(".trans." + className).attr("placeholder", val)
+            },
+            "text" : {
+               "field": ["txt_welcome", "txt_new_password", "txt_new_repassword", "txt_username", "txt_please_link", "txt_register", "txt_sign_up","txt_login", "txt_send", "txt_send_request", "txt_forgot_question", "txt_forgot", "txt_link_account", "txt_policy", "txt_switch_account", "txt_enter_game", "txt_login_other", "txt_phoneactivate_account", "txt_send_otp", "txt_phonenumber"],
+               "func": (className, val) => $(".trans." + className).html(val)
+            }
+        };
+
+        var socialManager = {
+            "display": {
+               "func": (className, val) => val != 1 || $(".social-btn.social-"+className+"_show-btn").show()
+            }
+        };
+
+        try {
+            for (const [key, value] of Object.entries(btnRegisId)) {
+                  document.getElementById(key).addEventListener("click", function (e) {
+                     e.preventDefault();
+                     document.getElementById("form-container-full").classList = value;
+                  });
+            };
+        }  catch (e) {
+         }
+        
+      </script>
+      
+      <script type="text/javascript" src="joysdk.js"></script>
+      <script type="text/javascript" src="main.js"></script>
+      <script type="text/javascript">
+            var showLoading = () => $('.loading-wrapper').addClass('active');
+            var hideLoading = () => {
+               $('.loading-wrapper').removeClass('active');
+               return "ok";
+            };
+
+           $('.back-to-close').on('click', function() {
+                var data = {
+                    action: "close-form"
+                };
+                sendData2Android(data);
+           });
+            $('.back-to-welcome').on('click', function() {
+                var data = {
+                    action: "close-to-welcome"
+                };
+                sendData2Android(data);
+           });
+           var inpEyeIcon = {
+             'password': "fa fa-eye-slash",
+             'text': "fa fa-eye"
+           };
+           $('.text-muted').on('click', function() {
+               var  pwdElm = $(this).siblings('input.inp-password');
+               if(pwdElm && pwdElm.length > 0) {
+                  pwdElm[0].type = pwdElm[0].type=='password' ? 'text': 'password';
+                  $(this).find('span')[0].classList = inpEyeIcon[pwdElm[0].type];
+               }
+           });
+       </script>
+   </body>
+</html>

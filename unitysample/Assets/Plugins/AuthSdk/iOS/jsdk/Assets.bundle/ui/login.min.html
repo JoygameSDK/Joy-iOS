@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login Form</title><link href="bootstrap.min.css" rel="stylesheet"><link href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" rel="stylesheet"><style>*{padding:0;margin:0;box-sizing:border-box;font-family:Poppins,sans-serif font-size: 14px}html{background:0 0}body{background:0 0}.container-full{margin:0}.container-full{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}.panel-heading{text-align:center;margin-bottom:10px}a:hover{text-decoration:none}.form-inline label{padding-left:10px;margin:0;cursor:pointer}.btn.btn-primary{margin-top:20px;border-radius:15px}.panel{min-height:240px;box-shadow:20px 20px 80px #dadada;border-radius:12px}.input-field{border-radius:5px;padding:5px;display:flex;align-items:center;cursor:pointer;border:1px solid #ddd;color:#4343ff;height:45px}input[type=password],input[type=text]{border:none;outline:0;box-shadow:none;width:100%}.fa-eye-slash.btn{border:none;outline:0;box-shadow:none}img{width:40px;height:40px;object-fit:cover;border-radius:50%;position:relative}a[target='_blank']{position:relative;transition:all .1s ease-in-out}.bordert{border-top:1px solid #aaa;position:relative}.bordert:after{content:"or connect with";position:absolute;top:-13px;left:33%;background-color:#fff;padding:0 8px}@media(max-width:360px){body{height:100%}.container-full{margin:0}.bordert:after{left:25%}}.wrap-boxes{padding:0}.form-wrapper{position:relative;top:0;left:0;transform:translateX(100%);display:none;transition:transform .5s ease,display 0s .5s}.login-active .form-wrapper.login-form{transform:translateX(0)!important;display:block;transition:transform .5s ease,display 0s}:not(.login-active) .login-form{transform:translateX(-100%);display:none;transition:transform .5s ease,display 0s .5s}.forgot-active .forgot-form,.signup-active .signup-form{transform:translateX(0);display:block;display:block;transition:transform .5s ease,display 0s}.back-to-login{position:absolute;left:16px;top:60%;transform:translateY(-50%);cursor:pointer;font-size:25px;color:#007bff;transition:color .3s}.back-to-login:hover{color:#007bff}.loading-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background-color:rgb(173 168 173 / 49%);z-index:9999;display:flex;justify-content:center;align-items:center}.loading-wrapper{display:none}.loading-wrapper.active{display:block}.loading-container{text-align:center;color:#0b29c3}.loading-text{font-size:20px;margin-top:10px;font-family:Poppins,sans-serif}.fa-spinner{font-size:50px;animation:spin 1s linear infinite}@keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}</style></head><body class="login-active" id="form-container-full"><div class="loading-wrapper"><div class="loading-overlay"><div class="loading-container"><i class="fas fa-spinner"></i><div class="loading-text"></div></div></div></div><div class="container-full form-wrapper login-form"><div class="row"><div class="offset-md-2 col-lg-5 col-md-7 offset-lg-4 offset-md-3 wrap-boxes"><div class="panel border bg-white"><div class="panel-heading"><h5 class="p-2">Login</h5></div><div class="panel-body pl-3 pr-3 pb-1"><form action="#" id="frm-login"><div class="form-group"><div class="input-field"><span class="far fa-user p-2"></span><input type="text" placeholder="Username or Email" name="username"></div></div><div class="form-group mb-1"><div class="input-field"><span class="fas fa-lock px-2"></span><input type="password" placeholder="Enter your Password" name="password"><button type="button" class="btn bg-white text-muted"><span class="far fa-eye-slash"></span></button></div></div><div class="form-inline" style="font-size:15px"><a class="text-left flex-fill" id="sign-up-link" href="#">Sign up</a><a href="#" id="forgot-link" class="flex-fill text-right">Forgot password?</a></div><div onclick="sendLogin()" class="btn btn-primary btn-block mt-2">Login</div></form></div><div class="mx-3 my-2 pt-1"><div class="text-center"><a onclick='sendSocialLogin("fb-login")' target="_blank" class="px-2"><img src="facebook.jpeg" alt=""></a><a onclick='sendSocialLogin("gg-login")' target="_blank" class="px-2"><img src="google.png" alt=""></a><a onclick='sendSocialLogin("playnow-login")' target="_blank" class="px-2"><img src="ic_guest2.png" alt=""></a></div></div></div></div></div></div><div class="container-full form-wrapper signup-form"><div class="row"><div class="offset-md-2 col-lg-5 col-md-7 offset-lg-4 offset-md-3 wrap-boxes"><div class="panel border bg-white pb-3"><div class="panel-heading position-relative"><h5 class="p-2"><span id="back-to-login" class="back-to-login text-left fa fa-angle-left"></span>Register</h5></div><div class="panel-body pl-3 pr-3 pb-1"><form id="frm-register"><div class="form-group"><div class="input-field"><span class="far fa-user p-2"></span><input type="text" placeholder="Username" name="username"></div></div><div class="form-group"><div class="input-field"><span class="far fa-envelope p-2"></span><input type="text" placeholder="Email" name="email"></div></div><div class="form-group"><div class="input-field"><span class="fas fa-lock p-2"></span><input type="password" placeholder="Create Password" name="password"></div></div><div onclick="sendRegister()" class="btn btn-primary btn-block mt-2">Sign Up</div></form></div></div></div></div></div><div class="container-full form-wrapper forgot-form"><div class="row"><div class="offset-md-2 col-lg-5 col-md-7 offset-lg-4 offset-md-3 wrap-boxes"><div class="panel border bg-white pb-3"><div class="panel-heading position-relative"><h5 class="p-2"><span id="back-to-login-forgot" class="back-to-login text-left fa fa-angle-left"></span>Forgot Password</h5></div><div class="panel-body pl-3 pr-3 py-3"><form id="frm-forgot"><div class="form-group pb-2 pt-4"><div class="input-field"><span class="far fa-user p-2"></span><input type="text" placeholder="Username" name="username"></div></div><div onclick="sendRequestPassword()" class="btn btn-primary btn-block mt-2">Send Request</div></form></div></div></div></div></div><script type="text/javascript" src="jquery-3.7.1.slim.min.js"></script><script>var btnRegisId = {
+            "sign-up-link": "signup-active",
+            "back-to-login": "login-active",
+            "back-to-login-forgot": "login-active",
+            "forgot-link": "forgot-active",
+        };
+
+        for (const [key, value] of Object.entries(btnRegisId)) {
+            document.getElementById(key).addEventListener("click", function (e) {
+                e.preventDefault();
+                document.getElementById("form-container-full").classList = value;
+            });
+        };</script><script type="text/javascript">var showLoading = () => $('.loading-wrapper').addClass('active');
+            var hideLoading = () => $('.loading-wrapper').removeClass('active');
+            var sendData2Android = function(data) {
+               try {
+                  console.log(data);
+                  Android.sendData(JSON.stringify(data));
+                  showLoading();
+               } catch (e) {
+                  alert("Android does not defined");
+                  hideLoading();
+               }
+            }
+           // Hàm này được gọi khi nhấn nút, gửi lệnh đến mã Java
+           function sendMessageToAndroid() {
+               var msg = "Hello from JavaScript!";
+               try {
+                  Android.showToast();
+               } catch (e) {
+                  alert(msg);
+                  hideLoading();
+               }
+           }
+
+           // Nhận dữ liệu từ Java khi tải trang
+           function receiveInitDataFromJava() {
+               try {
+                  var data = Android.getDataFromJava();
+                  document.getElementById("javaData").innerText = data;
+               } catch(e) {
+
+               }
+           }
+           function receiveInitDataFromJava() {
+               try {
+                  var data = Android.getInitDataFromJava();
+                  console.log('js data', data);
+                  if(!data) {
+                     throw new Error("Data is empty");
+                  }
+                  var dataObj = JSON.parse(data);
+                  $('#frm-login input[name=username]').val(dataObj.username);
+               } catch(e) {
+
+               }
+           }
+           function receiveDataFromJava(data) {
+               try {
+                  $('#frm-login input[name=username]').val(data);
+               } catch(e) {
+
+               }
+           }
+
+           function sendLogin() {
+             var formLogin = $("#frm-login");
+             var data = {
+                 username: formLogin.find("input[name='username']").val(),
+                 password: formLogin.find("input[name='password']").val(),
+                 action: "login"
+             };
+             sendData2Android(data);
+           }
+
+           function sendRegister() {
+             var formLogin = $("#frm-register");
+             var data = {
+                 username: formLogin.find("input[name='username']").val(),
+                 password: formLogin.find("input[name='password']").val(),
+                 email: formLogin.find("input[name='email']").val(),
+                 action: "register"
+             };
+             sendData2Android(data);
+           }
+           function sendRequestPassword() {
+             var formLogin = $("#frm-forgot");
+             var data = {
+                 username: formLogin.find("input[name='username']").val(),
+                 action: "request-password"
+             };
+             sendData2Android(data);
+           }
+           function sendSocialLogin(network) {
+             var formLogin = $("#frm-login");
+             var data = {
+                 action: network
+             };
+             sendData2Android(data);
+           }
+           function responseFromJava(data) {
+               var action = data.action;
+               var message = data.message;
+               var status = data.status;
+               switch(data.action) {
+                  case "request-password":
+                     if(status == 1) {
+                        $('.back-to-login')[0].click();
+                     }
+                     break;
+               }
+           }
+
+           var inpEyeIcon = {
+             'password': "fa fa-eye-slash",
+             'text': "fa fa-eye"
+           };
+           $('.text-muted').on('click', function() {
+               var  pwdElm = $(this).siblings('input[name=password]');
+               if(pwdElm && pwdElm.length > 0) {
+                  pwdElm[0].type = pwdElm[0].type=='password' ? 'text': 'password';
+                  $(this).find('span')[0].classList = inpEyeIcon[pwdElm[0].type];
+               }
+           });
+
+           // Chạy khi trang HTML tải xong
+           window.onload = function() {
+               receiveInitDataFromJava();
+           }</script></body></html>

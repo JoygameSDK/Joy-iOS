@@ -1,0 +1,70 @@
+alert_title_alert: Alert
+alert_accesstoken_empty: Access token is empty
+alert_username_empty: Username can not empty
+alert_username_invalid: Username invalid, Username must be at least 6 characters long and contain no special characters
+alert_password_empty: Password can not empty
+alert_password_invalid: Password invalid, Password must be at least 8 characters long
+alert_password_easy: Password is too simple
+alert_password_not_match: Password does not match
+alert_email_empty: Email can not empty
+alert_email_invalid: Email invalid
+alert_username_not_linked: This account can not be linked
+alert_facebook_error_data: Facebook login error
+alert_google_error_data: Google login error
+alert_disagree: You cannot create an account without agreeing to our policy.
+alert_birthday_empty: Please enter your date of birth.
+alert_birthday_error: Invalid date of birth, please check and try again.
+alert_birthday_adult_error: You are not yet 18 years old to participate in the game.
+txt_username: Username
+txt_email: Email
+txt_name: Your Name
+txt_username_email: Username or Email
+txt_password: Password
+txt_new_password: Create Password
+txt_new_repassword: Retype Password
+txt_logout: Logout
+txt_link_account: Link Account
+txt_welcome: Welcome
+txt_forgot: Forgot Password
+txt_forgot_question: Forgot Password?
+txt_login: Login
+txt_sign_up: Sign Up
+txt_register: Sign Up
+txt_signup: Sign Up
+txt_send: Send
+txt_send_request: Send Request
+txt_phoneactivate_account: Activate your account
+txt_enter_game: Enter Game
+txt_policy: I agree with <a target="_blank" class="cBlue btn-goto-privacy" href="" tabindex="0">the privacy policy.</a>
+txt_switch_account: Switch Account
+txt_please_link: Select a method to link your account
+txt_login_other: Log in with a different account
+txt_send_otp: Send OTP
+txt_phonenumber: Phone Number
+txt_otp_input: OTP Code
+txt_close: Close
+alert_password_minlen_error: Invalid password. The password must have at least 8 characters
+pay_01: Payment Init error
+alert_sign_in_missing: Please sign in
+alert_network_error: Network Error
+alert_data_error: Initialization data error
+alert_data_response_error: Error data response
+alert_request_sign: Signature Error
+alert_client_id_empty: Client id can not empty
+alert_phone_empty: Please enter your phone number
+alert_phone_invalid: Your phone number is invalid
+alert_otp_empty: Please enter OTP code
+alert_otp_invalid: OTP code is invalid
+
+alert_billing_empty: Please enter payment information
+alert_billing_connect_success: Payment connection successful
+alert_billing_connect_fail: Payment connection failed
+alert_billing_before_purchase_failed: Payment gateway initialization failed
+alert_billing_purchase_success: Payment verification successful
+alert_billing_purchase_failed: Payment failed
+alert_remove_token_failed: Error in processing, please try again
+alert_delete_title: CONFIRM ACCOUNT DELETION
+alert_delete_description: Are you sure you want to delete your account? This action will permanently delete all your data, including gameplay, items, and related information. After deletion, your account will be locked and await verification for the account deletion process.\nClick 'Confirm' to continue or 'Cancel' to go back.
+alert_un_del: Chức năng xoá tài khoản đang tạm đóng.
+alert_delete_success: Your account deletion request has been submitted successfully. The system will process it within a few minutes.
+alert_remove: Confirm deletion of the account

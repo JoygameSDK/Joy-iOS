@@ -1,0 +1,649 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2226CC8D2D92AD7500B9EBC3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2226CC8C2D92AD7500B9EBC3 /* PrivacyInfo.xcprivacy */; };
+		22926EE02CAACEF000682B49 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 22926EDF2CAACEF000682B49 /* AppDelegate.m */; };
+		22926EEB2CAACEF100682B49 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22926EEA2CAACEF100682B49 /* Assets.xcassets */; };
+		22926EEE2CAACEF100682B49 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 22926EED2CAACEF100682B49 /* Base */; };
+		22926EF12CAACEF100682B49 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 22926EF02CAACEF100682B49 /* main.m */; };
+		2292702B2CAB953400682B49 /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2292702A2CAB953400682B49 /* File.swift */; };
+		2292702E2CAB954C00682B49 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2292702D2CAB954C00682B49 /* Accelerate.framework */; };
+		22AB8E4D2CC8AD2300390D78 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 22AB8E4C2CC8AD2300390D78 /* GoogleService-Info.plist */; };
+		22AB8E562CCE7ECF00390D78 /* JViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 22AB8E532CCE7ECF00390D78 /* JViewController.xib */; };
+		22AB8E572CCE7ECF00390D78 /* JViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 22AB8E552CCE7ECF00390D78 /* JViewController.m */; };
+		22B74CBE2D9AD35400D48E3B /* AdSupport.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22B74CBA2D9AD35400D48E3B /* AdSupport.framework */; };
+		22B74CBF2D9AD35400D48E3B /* AdServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22B74CBD2D9AD35400D48E3B /* AdServices.framework */; };
+		22B74D082D9CCB4700D48E3B /* JoySDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22B74CC62D9CCB4700D48E3B /* JoySDK.xcframework */; };
+		22B74D0E2D9CCB4700D48E3B /* Assets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 22B74CC52D9CCB4700D48E3B /* Assets.bundle */; };
+		22E001F82FE188A600B43E04 /* AppAuth.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001E22FE188A600B43E04 /* AppAuth.xcframework */; };
+		22E001FA2FE188A600B43E04 /* FBSDKLoginKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001C82FE188A600B43E04 /* FBSDKLoginKit.xcframework */; };
+		22E001FB2FE188A600B43E04 /* FBAEMKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001C52FE188A600B43E04 /* FBAEMKit.xcframework */; };
+		22E001FC2FE188A600B43E04 /* GoogleDataTransport.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001D62FE188A600B43E04 /* GoogleDataTransport.xcframework */; };
+		22E001FD2FE188A600B43E04 /* FBSDKCoreKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001C62FE188A600B43E04 /* FBSDKCoreKit.xcframework */; };
+		22E001FF2FE188A600B43E04 /* FBSDKCoreKit_Basics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001C72FE188A600B43E04 /* FBSDKCoreKit_Basics.xcframework */; };
+		22E002002FE188A600B43E04 /* GTMSessionFetcher.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001E62FE188A600B43E04 /* GTMSessionFetcher.xcframework */; };
+		22E002012FE188A600B43E04 /* GTMAppAuth.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001E52FE188A600B43E04 /* GTMAppAuth.xcframework */; };
+		22E002042FE188A600B43E04 /* FirebaseMessaging.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001D52FE188A600B43E04 /* FirebaseMessaging.xcframework */; };
+		22E002072FE188A600B43E04 /* AppCheckCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001E32FE188A600B43E04 /* AppCheckCore.xcframework */; };
+		22E002082FE188A600B43E04 /* AppsFlyerLib.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001C42FE188A600B43E04 /* AppsFlyerLib.xcframework */; };
+		22E0020B2FE188A600B43E04 /* GoogleSignIn.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E001E42FE188A600B43E04 /* GoogleSignIn.xcframework */; };
+		22E002172FE1896600B43E04 /* FirebaseRemoteConfigInterop.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002102FE1896600B43E04 /* FirebaseRemoteConfigInterop.xcframework */; };
+		22E002182FE1896600B43E04 /* FirebaseABTesting.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0020C2FE1896600B43E04 /* FirebaseABTesting.xcframework */; };
+		22E002192FE1896600B43E04 /* FirebasePerformance.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0020E2FE1896600B43E04 /* FirebasePerformance.xcframework */; };
+		22E0021A2FE1896600B43E04 /* Promises.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002142FE1896600B43E04 /* Promises.xcframework */; };
+		22E0021B2FE1896600B43E04 /* FirebaseSharedSwift.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002122FE1896600B43E04 /* FirebaseSharedSwift.xcframework */; };
+		22E0021C2FE1896600B43E04 /* FirebaseCoreExtension.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0020D2FE1896600B43E04 /* FirebaseCoreExtension.xcframework */; };
+		22E0021D2FE1896600B43E04 /* FirebaseSessions.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002112FE1896600B43E04 /* FirebaseSessions.xcframework */; };
+		22E0021E2FE1896600B43E04 /* FirebaseRemoteConfig.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0020F2FE1896600B43E04 /* FirebaseRemoteConfig.xcframework */; };
+		22E002402FE18A1300B43E04 /* GoogleAppMeasurementIdentitySupport.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0023C2FE18A1300B43E04 /* GoogleAppMeasurementIdentitySupport.xcframework */; };
+		22E002412FE18A1300B43E04 /* GoogleUtilities.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0023D2FE18A1300B43E04 /* GoogleUtilities.xcframework */; };
+		22E002422FE18A1300B43E04 /* FirebaseCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002372FE18A1300B43E04 /* FirebaseCore.xcframework */; };
+		22E002432FE18A1300B43E04 /* FBLPromises.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002352FE18A1300B43E04 /* FBLPromises.xcframework */; };
+		22E002442FE18A1300B43E04 /* FirebaseCoreInternal.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002382FE18A1300B43E04 /* FirebaseCoreInternal.xcframework */; };
+		22E002452FE18A1300B43E04 /* FirebaseAnalytics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002362FE18A1300B43E04 /* FirebaseAnalytics.xcframework */; };
+		22E002462FE18A1300B43E04 /* GoogleAdsOnDeviceConversion.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0023A2FE18A1300B43E04 /* GoogleAdsOnDeviceConversion.xcframework */; };
+		22E002472FE18A1300B43E04 /* FirebaseInstallations.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E002392FE18A1300B43E04 /* FirebaseInstallations.xcframework */; };
+		22E002482FE18A1300B43E04 /* GoogleAppMeasurement.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0023B2FE18A1300B43E04 /* GoogleAppMeasurement.xcframework */; };
+		22E002492FE18A1300B43E04 /* nanopb.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0023E2FE18A1300B43E04 /* nanopb.xcframework */; };
+		22E0024B2FE18A3C00B43E04 /* FirebaseCrashlytics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22E0024A2FE18A3C00B43E04 /* FirebaseCrashlytics.xcframework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2226CC8C2D92AD7500B9EBC3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		22926EDB2CAACEF000682B49 /* JoySample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JoySample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		22926EDE2CAACEF000682B49 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		22926EDF2CAACEF000682B49 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		22926EEA2CAACEF100682B49 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		22926EED2CAACEF100682B49 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		22926EEF2CAACEF100682B49 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		22926EF02CAACEF100682B49 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		229270292CAB953400682B49 /* JoySample-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "JoySample-Bridging-Header.h"; sourceTree = "<group>"; };
+		2292702A2CAB953400682B49 /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		2292702D2CAB954C00682B49 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		229271A82CB422AF00682B49 /* JoySample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JoySample.entitlements; sourceTree = "<group>"; };
+		22AB8E4C2CC8AD2300390D78 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		22AB8E532CCE7ECF00390D78 /* JViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = JViewController.xib; sourceTree = "<group>"; };
+		22AB8E542CCE7ECF00390D78 /* JViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JViewController.h; sourceTree = "<group>"; };
+		22AB8E552CCE7ECF00390D78 /* JViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JViewController.m; sourceTree = "<group>"; };
+		22B74CBA2D9AD35400D48E3B /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
+		22B74CBD2D9AD35400D48E3B /* AdServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdServices.framework; path = System/Library/Frameworks/AdServices.framework; sourceTree = SDKROOT; };
+		22B74CC52D9CCB4700D48E3B /* Assets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Assets.bundle; sourceTree = "<group>"; };
+		22B74CC62D9CCB4700D48E3B /* JoySDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = JoySDK.xcframework; sourceTree = "<group>"; };
+		22C285112D8D124C00A98CA5 /* JoySampleRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JoySampleRelease.entitlements; sourceTree = "<group>"; };
+		22E001C42FE188A600B43E04 /* AppsFlyerLib.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:6UQAD4B3U2:APPSFLYER LTD"; lastKnownFileType = wrapper.xcframework; path = AppsFlyerLib.xcframework; sourceTree = "<group>"; };
+		22E001C52FE188A600B43E04 /* FBAEMKit.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:V9WTTPBFK9:Meta Platforms, Inc."; lastKnownFileType = wrapper.xcframework; path = FBAEMKit.xcframework; sourceTree = "<group>"; };
+		22E001C62FE188A600B43E04 /* FBSDKCoreKit.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:V9WTTPBFK9:Meta Platforms, Inc."; lastKnownFileType = wrapper.xcframework; path = FBSDKCoreKit.xcframework; sourceTree = "<group>"; };
+		22E001C72FE188A600B43E04 /* FBSDKCoreKit_Basics.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:V9WTTPBFK9:Meta Platforms, Inc."; lastKnownFileType = wrapper.xcframework; path = FBSDKCoreKit_Basics.xcframework; sourceTree = "<group>"; };
+		22E001C82FE188A600B43E04 /* FBSDKLoginKit.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:V9WTTPBFK9:Meta Platforms, Inc."; lastKnownFileType = wrapper.xcframework; path = FBSDKLoginKit.xcframework; sourceTree = "<group>"; };
+		22E001D52FE188A600B43E04 /* FirebaseMessaging.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseMessaging.xcframework; sourceTree = "<group>"; };
+		22E001D62FE188A600B43E04 /* GoogleDataTransport.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleDataTransport.xcframework; sourceTree = "<group>"; };
+		22E001E22FE188A600B43E04 /* AppAuth.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = AppAuth.xcframework; sourceTree = "<group>"; };
+		22E001E32FE188A600B43E04 /* AppCheckCore.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = AppCheckCore.xcframework; sourceTree = "<group>"; };
+		22E001E42FE188A600B43E04 /* GoogleSignIn.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleSignIn.xcframework; sourceTree = "<group>"; };
+		22E001E52FE188A600B43E04 /* GTMAppAuth.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GTMAppAuth.xcframework; sourceTree = "<group>"; };
+		22E001E62FE188A600B43E04 /* GTMSessionFetcher.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GTMSessionFetcher.xcframework; sourceTree = "<group>"; };
+		22E001E82FE188A600B43E04 /* Firebase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Firebase.h; sourceTree = "<group>"; };
+		22E001EA2FE188A600B43E04 /* module.modulemap */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = module.modulemap; sourceTree = "<group>"; };
+		22E0020C2FE1896600B43E04 /* FirebaseABTesting.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseABTesting.xcframework; sourceTree = "<group>"; };
+		22E0020D2FE1896600B43E04 /* FirebaseCoreExtension.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreExtension.xcframework; sourceTree = "<group>"; };
+		22E0020E2FE1896600B43E04 /* FirebasePerformance.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebasePerformance.xcframework; sourceTree = "<group>"; };
+		22E0020F2FE1896600B43E04 /* FirebaseRemoteConfig.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseRemoteConfig.xcframework; sourceTree = "<group>"; };
+		22E002102FE1896600B43E04 /* FirebaseRemoteConfigInterop.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseRemoteConfigInterop.xcframework; sourceTree = "<group>"; };
+		22E002112FE1896600B43E04 /* FirebaseSessions.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseSessions.xcframework; sourceTree = "<group>"; };
+		22E002122FE1896600B43E04 /* FirebaseSharedSwift.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseSharedSwift.xcframework; sourceTree = "<group>"; };
+		22E002142FE1896600B43E04 /* Promises.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = Promises.xcframework; sourceTree = "<group>"; };
+		22E0021F2FE189BA00B43E04 /* Firebase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Firebase.h; sourceTree = "<group>"; };
+		22E002352FE18A1300B43E04 /* FBLPromises.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FBLPromises.xcframework; sourceTree = "<group>"; };
+		22E002362FE18A1300B43E04 /* FirebaseAnalytics.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseAnalytics.xcframework; sourceTree = "<group>"; };
+		22E002372FE18A1300B43E04 /* FirebaseCore.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCore.xcframework; sourceTree = "<group>"; };
+		22E002382FE18A1300B43E04 /* FirebaseCoreInternal.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreInternal.xcframework; sourceTree = "<group>"; };
+		22E002392FE18A1300B43E04 /* FirebaseInstallations.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseInstallations.xcframework; sourceTree = "<group>"; };
+		22E0023A2FE18A1300B43E04 /* GoogleAdsOnDeviceConversion.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAdsOnDeviceConversion.xcframework; sourceTree = "<group>"; };
+		22E0023B2FE18A1300B43E04 /* GoogleAppMeasurement.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurement.xcframework; sourceTree = "<group>"; };
+		22E0023C2FE18A1300B43E04 /* GoogleAppMeasurementIdentitySupport.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurementIdentitySupport.xcframework; sourceTree = "<group>"; };
+		22E0023D2FE18A1300B43E04 /* GoogleUtilities.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleUtilities.xcframework; sourceTree = "<group>"; };
+		22E0023E2FE18A1300B43E04 /* nanopb.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = nanopb.xcframework; sourceTree = "<group>"; };
+		22E0024A2FE18A3C00B43E04 /* FirebaseCrashlytics.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCrashlytics.xcframework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22926ED82CAACEF000682B49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22B74CBE2D9AD35400D48E3B /* AdSupport.framework in Frameworks */,
+				22B74CBF2D9AD35400D48E3B /* AdServices.framework in Frameworks */,
+				22E002172FE1896600B43E04 /* FirebaseRemoteConfigInterop.xcframework in Frameworks */,
+				22E002182FE1896600B43E04 /* FirebaseABTesting.xcframework in Frameworks */,
+				22E002192FE1896600B43E04 /* FirebasePerformance.xcframework in Frameworks */,
+				22E0021A2FE1896600B43E04 /* Promises.xcframework in Frameworks */,
+				22E0021B2FE1896600B43E04 /* FirebaseSharedSwift.xcframework in Frameworks */,
+				22E0021C2FE1896600B43E04 /* FirebaseCoreExtension.xcframework in Frameworks */,
+				22E0021D2FE1896600B43E04 /* FirebaseSessions.xcframework in Frameworks */,
+				22E0021E2FE1896600B43E04 /* FirebaseRemoteConfig.xcframework in Frameworks */,
+				22E001F82FE188A600B43E04 /* AppAuth.xcframework in Frameworks */,
+				22E001FA2FE188A600B43E04 /* FBSDKLoginKit.xcframework in Frameworks */,
+				22E001FB2FE188A600B43E04 /* FBAEMKit.xcframework in Frameworks */,
+				22E001FC2FE188A600B43E04 /* GoogleDataTransport.xcframework in Frameworks */,
+				22E001FD2FE188A600B43E04 /* FBSDKCoreKit.xcframework in Frameworks */,
+				22E001FF2FE188A600B43E04 /* FBSDKCoreKit_Basics.xcframework in Frameworks */,
+				22E002002FE188A600B43E04 /* GTMSessionFetcher.xcframework in Frameworks */,
+				22E002012FE188A600B43E04 /* GTMAppAuth.xcframework in Frameworks */,
+				22E002042FE188A600B43E04 /* FirebaseMessaging.xcframework in Frameworks */,
+				22E002072FE188A600B43E04 /* AppCheckCore.xcframework in Frameworks */,
+				22E002082FE188A600B43E04 /* AppsFlyerLib.xcframework in Frameworks */,
+				22E0020B2FE188A600B43E04 /* GoogleSignIn.xcframework in Frameworks */,
+				22B74D082D9CCB4700D48E3B /* JoySDK.xcframework in Frameworks */,
+				2292702E2CAB954C00682B49 /* Accelerate.framework in Frameworks */,
+				22E002402FE18A1300B43E04 /* GoogleAppMeasurementIdentitySupport.xcframework in Frameworks */,
+				22E002412FE18A1300B43E04 /* GoogleUtilities.xcframework in Frameworks */,
+				22E002422FE18A1300B43E04 /* FirebaseCore.xcframework in Frameworks */,
+				22E002432FE18A1300B43E04 /* FBLPromises.xcframework in Frameworks */,
+				22E002442FE18A1300B43E04 /* FirebaseCoreInternal.xcframework in Frameworks */,
+				22E002452FE18A1300B43E04 /* FirebaseAnalytics.xcframework in Frameworks */,
+				22E002462FE18A1300B43E04 /* GoogleAdsOnDeviceConversion.xcframework in Frameworks */,
+				22E0024B2FE18A3C00B43E04 /* FirebaseCrashlytics.xcframework in Frameworks */,
+				22E002472FE18A1300B43E04 /* FirebaseInstallations.xcframework in Frameworks */,
+				22E002482FE18A1300B43E04 /* GoogleAppMeasurement.xcframework in Frameworks */,
+				22E002492FE18A1300B43E04 /* nanopb.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		22926ED22CAACEF000682B49 = {
+			isa = PBXGroup;
+			children = (
+				22926EDD2CAACEF000682B49 /* JoySample */,
+				22926EDC2CAACEF000682B49 /* Products */,
+				2292702C2CAB954C00682B49 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		22926EDC2CAACEF000682B49 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				22926EDB2CAACEF000682B49 /* JoySample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		22926EDD2CAACEF000682B49 /* JoySample */ = {
+			isa = PBXGroup;
+			children = (
+				2226CC8C2D92AD7500B9EBC3 /* PrivacyInfo.xcprivacy */,
+				22C285112D8D124C00A98CA5 /* JoySampleRelease.entitlements */,
+				229271A82CB422AF00682B49 /* JoySample.entitlements */,
+				229270142CAAED1700682B49 /* sdk */,
+				22926EDE2CAACEF000682B49 /* AppDelegate.h */,
+				22926EDF2CAACEF000682B49 /* AppDelegate.m */,
+				2292702A2CAB953400682B49 /* File.swift */,
+				22AB8E542CCE7ECF00390D78 /* JViewController.h */,
+				22AB8E552CCE7ECF00390D78 /* JViewController.m */,
+				22AB8E532CCE7ECF00390D78 /* JViewController.xib */,
+				22926EEA2CAACEF100682B49 /* Assets.xcassets */,
+				22926EEC2CAACEF100682B49 /* LaunchScreen.storyboard */,
+				22AB8E4C2CC8AD2300390D78 /* GoogleService-Info.plist */,
+				22926EEF2CAACEF100682B49 /* Info.plist */,
+				22926EF02CAACEF100682B49 /* main.m */,
+				229270292CAB953400682B49 /* JoySample-Bridging-Header.h */,
+			);
+			path = JoySample;
+			sourceTree = "<group>";
+		};
+		229270142CAAED1700682B49 /* sdk */ = {
+			isa = PBXGroup;
+			children = (
+				22B74CC52D9CCB4700D48E3B /* Assets.bundle */,
+				22B74CC62D9CCB4700D48E3B /* JoySDK.xcframework */,
+				22B74CEE2D9CCB4700D48E3B /* libs */,
+			);
+			path = sdk;
+			sourceTree = "<group>";
+		};
+		2292702C2CAB954C00682B49 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				22B74CBD2D9AD35400D48E3B /* AdServices.framework */,
+				22B74CBA2D9AD35400D48E3B /* AdSupport.framework */,
+				2292702D2CAB954C00682B49 /* Accelerate.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		22B74CEE2D9CCB4700D48E3B /* libs */ = {
+			isa = PBXGroup;
+			children = (
+				22E0021F2FE189BA00B43E04 /* Firebase.h */,
+				22E001C42FE188A600B43E04 /* AppsFlyerLib.xcframework */,
+				22E001C92FE188A600B43E04 /* Facebook SDK v18.0.3 */,
+				22E001EB2FE188A600B43E04 /* Firebase */,
+			);
+			path = libs;
+			sourceTree = "<group>";
+		};
+		22E001C92FE188A600B43E04 /* Facebook SDK v18.0.3 */ = {
+			isa = PBXGroup;
+			children = (
+				22E001C52FE188A600B43E04 /* FBAEMKit.xcframework */,
+				22E001C62FE188A600B43E04 /* FBSDKCoreKit.xcframework */,
+				22E001C72FE188A600B43E04 /* FBSDKCoreKit_Basics.xcframework */,
+				22E001C82FE188A600B43E04 /* FBSDKLoginKit.xcframework */,
+			);
+			path = "Facebook SDK v18.0.3";
+			sourceTree = "<group>";
+		};
+		22E001D72FE188A600B43E04 /* FirebaseMessaging */ = {
+			isa = PBXGroup;
+			children = (
+				22E001D52FE188A600B43E04 /* FirebaseMessaging.xcframework */,
+				22E001D62FE188A600B43E04 /* GoogleDataTransport.xcframework */,
+			);
+			path = FirebaseMessaging;
+			sourceTree = "<group>";
+		};
+		22E001E72FE188A600B43E04 /* GoogleSignIn */ = {
+			isa = PBXGroup;
+			children = (
+				22E001E22FE188A600B43E04 /* AppAuth.xcframework */,
+				22E001E32FE188A600B43E04 /* AppCheckCore.xcframework */,
+				22E001E42FE188A600B43E04 /* GoogleSignIn.xcframework */,
+				22E001E52FE188A600B43E04 /* GTMAppAuth.xcframework */,
+				22E001E62FE188A600B43E04 /* GTMSessionFetcher.xcframework */,
+			);
+			path = GoogleSignIn;
+			sourceTree = "<group>";
+		};
+		22E001EB2FE188A600B43E04 /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+				22E0024A2FE18A3C00B43E04 /* FirebaseCrashlytics.xcframework */,
+				22E0023F2FE18A1300B43E04 /* FirebaseAnalytics */,
+				22E002152FE1896600B43E04 /* FirebasePerformance */,
+				22E001D72FE188A600B43E04 /* FirebaseMessaging */,
+				22E001E72FE188A600B43E04 /* GoogleSignIn */,
+				22E001E82FE188A600B43E04 /* Firebase.h */,
+				22E001EA2FE188A600B43E04 /* module.modulemap */,
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		22E002152FE1896600B43E04 /* FirebasePerformance */ = {
+			isa = PBXGroup;
+			children = (
+				22E0020C2FE1896600B43E04 /* FirebaseABTesting.xcframework */,
+				22E0020D2FE1896600B43E04 /* FirebaseCoreExtension.xcframework */,
+				22E0020E2FE1896600B43E04 /* FirebasePerformance.xcframework */,
+				22E0020F2FE1896600B43E04 /* FirebaseRemoteConfig.xcframework */,
+				22E002102FE1896600B43E04 /* FirebaseRemoteConfigInterop.xcframework */,
+				22E002112FE1896600B43E04 /* FirebaseSessions.xcframework */,
+				22E002122FE1896600B43E04 /* FirebaseSharedSwift.xcframework */,
+				22E002142FE1896600B43E04 /* Promises.xcframework */,
+			);
+			path = FirebasePerformance;
+			sourceTree = "<group>";
+		};
+		22E0023F2FE18A1300B43E04 /* FirebaseAnalytics */ = {
+			isa = PBXGroup;
+			children = (
+				22E002352FE18A1300B43E04 /* FBLPromises.xcframework */,
+				22E002362FE18A1300B43E04 /* FirebaseAnalytics.xcframework */,
+				22E002372FE18A1300B43E04 /* FirebaseCore.xcframework */,
+				22E002382FE18A1300B43E04 /* FirebaseCoreInternal.xcframework */,
+				22E002392FE18A1300B43E04 /* FirebaseInstallations.xcframework */,
+				22E0023A2FE18A1300B43E04 /* GoogleAdsOnDeviceConversion.xcframework */,
+				22E0023B2FE18A1300B43E04 /* GoogleAppMeasurement.xcframework */,
+				22E0023C2FE18A1300B43E04 /* GoogleAppMeasurementIdentitySupport.xcframework */,
+				22E0023D2FE18A1300B43E04 /* GoogleUtilities.xcframework */,
+				22E0023E2FE18A1300B43E04 /* nanopb.xcframework */,
+			);
+			path = FirebaseAnalytics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22926EDA2CAACEF000682B49 /* JoySample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22926EF42CAACEF100682B49 /* Build configuration list for PBXNativeTarget "JoySample" */;
+			buildPhases = (
+				22926ED72CAACEF000682B49 /* Sources */,
+				22926ED82CAACEF000682B49 /* Frameworks */,
+				22926ED92CAACEF000682B49 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JoySample;
+			productName = JoySample;
+			productReference = 22926EDB2CAACEF000682B49 /* JoySample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		22926ED32CAACEF000682B49 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1540;
+				ORGANIZATIONNAME = "Ty Nguyen Ngoc";
+				TargetAttributes = {
+					22926EDA2CAACEF000682B49 = {
+						CreatedOnToolsVersion = 15.4;
+						LastSwiftMigration = 1540;
+					};
+				};
+			};
+			buildConfigurationList = 22926ED62CAACEF000682B49 /* Build configuration list for PBXProject "JoySample" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 22926ED22CAACEF000682B49;
+			productRefGroup = 22926EDC2CAACEF000682B49 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				22926EDA2CAACEF000682B49 /* JoySample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		22926ED92CAACEF000682B49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22926EEB2CAACEF100682B49 /* Assets.xcassets in Resources */,
+				22926EEE2CAACEF100682B49 /* Base in Resources */,
+				22AB8E562CCE7ECF00390D78 /* JViewController.xib in Resources */,
+				22B74D0E2D9CCB4700D48E3B /* Assets.bundle in Resources */,
+				2226CC8D2D92AD7500B9EBC3 /* PrivacyInfo.xcprivacy in Resources */,
+				22AB8E4D2CC8AD2300390D78 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22926ED72CAACEF000682B49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2292702B2CAB953400682B49 /* File.swift in Sources */,
+				22926EE02CAACEF000682B49 /* AppDelegate.m in Sources */,
+				22AB8E572CCE7ECF00390D78 /* JViewController.m in Sources */,
+				22926EF12CAACEF100682B49 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		22926EEC2CAACEF100682B49 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				22926EED2CAACEF100682B49 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		22926EF22CAACEF100682B49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					"JDEV=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lc++",
+					"-ObjC",
+				);
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		22926EF32CAACEF100682B49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lc++",
+					"-ObjC",
+				);
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		22926EF52CAACEF100682B49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = JoySample/JoySample.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 4864HT67MZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JoySample/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JoySample;
+				INFOPLIST_KEY_NSMotionUsageDescription = "This app needs to be able to access your motion use";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This identifier will be used to deliver personalized ads to you.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver personalized ads to you.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mongtaydu.idle.joy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = B02_Dev;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "JoySample/JoySample-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		22926EF62CAACEF100682B49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = JoySample/JoySampleRelease.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution: VMGE COMPANY LIMITED (SF6M7YC4CV)";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 4864HT67MZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JoySample/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JoySample;
+				INFOPLIST_KEY_NSMotionUsageDescription = "This app needs to be able to access your motion use";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This identifier will be used to deliver personalized ads to you.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver personalized ads to you.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mongtaydu.idle.joy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = B02_Dev;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "JoySample/JoySample-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22926ED62CAACEF000682B49 /* Build configuration list for PBXProject "JoySample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22926EF22CAACEF100682B49 /* Debug */,
+				22926EF32CAACEF100682B49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22926EF42CAACEF100682B49 /* Build configuration list for PBXNativeTarget "JoySample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22926EF52CAACEF100682B49 /* Debug */,
+				22926EF62CAACEF100682B49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 22926ED32CAACEF000682B49 /* Project object */;
+}
