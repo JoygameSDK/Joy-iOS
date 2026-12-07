@@ -121,6 +121,13 @@
     [[JoySDK instance] setNotifyListener:^(NSString *type, NSDictionary *data) {
         if (type != nil && [type isEqual:@"logout"]) {
             //logut success
+            self->_lblName.text = @"";
+            [self.lblName setHidden:YES];
+            [self.viewSignIn setHidden:NO];
+            [self.btn_clear setHidden:YES];
+            [self.btn_IAP setHidden:YES];
+            [self.btn_clear setHidden:YES];
+            [self.btnTracking setHidden:YES];
         }
         NSLog(@"[Demo] SDK notify type = %@, data = %@", type, data);
     }];

@@ -63,4 +63,8 @@ didFinishLaunchingWithOptions:(NSDictionary *)launchOptions;
 - (void) maintenance:(void(^)(void) )openCallback;
 - (void) foneVerify:(void (^)(void))openCallback;
 - (void) setMaintenace:(bool) isMaintenace;
+#pragma user center
+- (void) setRoleInfo:(NSString *)roleId roleName:(NSString *)roleName serverId:(NSString *)serverId
+          serverName:(NSString *)serverName level:(NSInteger)level;
+- (void) setUserCenterEventHandler:(void (^)(NSString *name, NSDictionary *data))handler;
 @end
