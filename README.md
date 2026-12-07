@@ -288,7 +288,7 @@ Add the following methods in your `AppDelegate.m` to ensure JoySDK handles track
 Register a block to receive events that the SDK sends to the game (for example, when the player logs out).
 
 ```objc
-[[NFsdk instance] setNotifyListener:^(NSString *type, NSDictionary *data) {
+[[JoySDK instance] setNotifyListener:^(NSString *type, NSDictionary *data) {
     if ([type isEqualToString:@"logout"]) {
         NSString *userId = data[@"userId"];
         // Game logout
@@ -300,7 +300,7 @@ Register a block to receive events that the SDK sends to the game (for example, 
 
 | Parameter | Type | Description |
 |---|---|---|
-| `type` | `NSString *` | Event type; compare it with the `NFsdkNotifyType*` constants |
+| `type` | `NSString *` | Event type, e.g. `@"logout"` |
 | `data` | `NSDictionary *` | Extra data for the event |
 
 **Notes**
@@ -416,7 +416,7 @@ product.serverId = @"S1";
 product.roleId = @"R123";
 product.extraInfo = @"promo=summer";
 
-[[JoySDK instance] payment:productObject andCallback:^(NSString *code, NSString *message) {
+[[JoySDK instance] payment:product andCallback:^(NSString *code, NSString *message) {
     // code == @"1" → Payment successful
     // code == @"0" → Payment failed
     // message → Descriptive status or error message
