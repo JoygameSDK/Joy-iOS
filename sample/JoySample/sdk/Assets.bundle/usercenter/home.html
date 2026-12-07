@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>JoySDK User Center</title>
+  <link rel="stylesheet" href="home.css">
+  <script src="joyuc.js"></script>
+</head>
+<body>
+  <div class="uc-card" id="list">
+    <button class="uc-row" data-screen="switchAccount">
+      <span class="uc-icon"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg></span>
+      <span class="uc-label trans switch_account">Đổi tài khoản</span>
+      <svg class="uc-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <button class="uc-row" data-item="news" data-screen="news">
+      <span class="uc-icon"><svg viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg></span>
+      <span class="uc-label trans news">Tin tức &amp; sự kiện</span>
+      <svg class="uc-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <button class="uc-row" data-item="terms" data-screen="terms">
+      <span class="uc-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span>
+      <span class="uc-label trans terms">Điều khoản sử dụng</span>
+      <svg class="uc-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <button class="uc-row" data-item="privacy" data-screen="privacy">
+      <span class="uc-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <span class="uc-label trans privacy">Chính sách bảo mật</span>
+      <svg class="uc-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script>
+    (function () {
+      var rows = Array.prototype.slice.call(document.querySelectorAll('.uc-row'));
+
+      function markLast() {
+        var visible = rows.filter(function (r) { return !r.hidden; });
+        rows.forEach(function (r) { r.classList.toggle('is-last', r === visible[visible.length - 1]); });
+        document.getElementById('list').hidden = visible.length === 0;
+      }
+
+      rows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          if (row.dataset.href) {
+            location.href = row.dataset.href;
+            return;
+          }
+          if (row.dataset.url) {
+            JoyUC.call('openUrl', { url: row.dataset.url, mode: row.dataset.mode || 'inline', title: row.dataset.title }).catch(function () {});
+            return;
+          }
+          JoyUC.call('openNative', { screen: row.dataset.screen }).catch(function () {});
+        });
+      });
+
+      JoyUC.on('render', function (s) {
+        var items = s.items || {};
+        rows.forEach(function (r) { r.hidden = items[r.dataset.item] === false; });
+        markLast();
+        JoyUC.call('ready').catch(function () {});
+      });
+
+      markLast();
+    })();
+  </script>
+</body>
+</html>
