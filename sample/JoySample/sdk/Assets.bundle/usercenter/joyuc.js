@@ -4,15 +4,30 @@
 
   var VERSION = 1;
   var TIMEOUT_MS = 15000;
-  var NO_TIMEOUT = { dialog: true, share: true };
+  var NO_TIMEOUT = { dialog: true, share: true, gameRequest: true };
   var seq = 0;
   var pending = {};
   var listeners = {};
 
-  function channel() {
+  var RECEIVERS = { render: true, onResult: true, onEvent: true };
+
+  function iosChannel() {
     var w = window.webkit;
-    if (w && w.messageHandlers && w.messageHandlers.joyUC) return w.messageHandlers.joyUC;
-    if (window.joyUC && typeof window.joyUC.postMessage === 'function') return window.joyUC;
+    return w && w.messageHandlers && w.messageHandlers.joyUC ? w.messageHandlers.joyUC : null;
+  }
+
+  function androidChannel() {
+    var a = window.joyUC;
+    return a && typeof a.postMessage === 'function' ? a : null;
+  }
+
+  function channel() {
+    return iosChannel() || androidChannel();
+  }
+
+  function detectPlatform() {
+    if (iosChannel()) return 'ios';
+    if (androidChannel()) return 'android';
     return null;
   }
 
@@ -30,6 +45,7 @@
     __v: VERSION,
     state: null,
     get isNative() { return channel() !== null; },
+    get platform() { return (JoyUC.state && JoyUC.state.platform) || detectPlatform(); },
 
     call: function (action, params) {
       return new Promise(function (resolve, reject) {
@@ -96,8 +112,27 @@
 
     onEvent: function (name, data) {
       emit(name, data || {});
+    },
+
+    receive: function (message) {
+      var m = message;
+      if (typeof m === 'string') {
+        try { m = JSON.parse(m); } catch (e) { return false; }
+      }
+      if (!m || typeof m !== 'object' || !RECEIVERS[m.fn]) return false;
+      var args = Array.isArray(m.args) ? m.args : [];
+      JoyUC[m.fn].apply(JoyUC, args);
+      return true;
     }
   };
 
   window.JoyUC = JoyUC;
+
+  var android = !iosChannel() && androidChannel();
+  if (android) {
+    if (typeof android.addEventListener === 'function') {
+      android.addEventListener('message', function (e) { JoyUC.receive(e && e.data); });
+    }
+    try { android.postMessage(JSON.stringify({ v: VERSION, type: 'hello' })); } catch (e) {}
+  }
 })();

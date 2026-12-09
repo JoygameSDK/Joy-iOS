@@ -51,7 +51,7 @@
             JoyUC.call('openUrl', { url: row.dataset.url, mode: row.dataset.mode || 'inline', title: row.dataset.title }).catch(function () {});
             return;
           }
-          JoyUC.call('openNative', { screen: row.dataset.screen }).catch(function () {});
+          JoyUC.call('openNative', { screen: row.dataset.screen, url: row.dataset.nativeUrl || null }).catch(function () {});
         });
       });
 

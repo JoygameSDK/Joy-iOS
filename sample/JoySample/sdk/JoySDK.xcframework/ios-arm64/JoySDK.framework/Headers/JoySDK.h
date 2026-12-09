@@ -28,6 +28,8 @@ typedef NS_ENUM(NSInteger, PageType) {
 + (JoySDK *) instance;
 + (void) toPage:(PageType )type andCompleted:(void (^)(void))completed;
 - (void) setNotifyListener:(void (^)(NSString *, NSDictionary *))listener;
+- (void) requestGameEvent:(void (^)(NSString *type, NSDictionary *data, void (^reply)(NSDictionary *result)))listener;
+- (void) replyNotify:(NSString *)requestId data:(NSDictionary *)data;
 - (void) setSdkDelegate:(id<NSDKDelegate>) cSdkDelegate;
 - (void) initSdk:(void(^)(NSString *))callback;
 - (void) quickLogin;
@@ -66,5 +68,4 @@ didFinishLaunchingWithOptions:(NSDictionary *)launchOptions;
 #pragma user center
 - (void) setRoleInfo:(NSString *)roleId roleName:(NSString *)roleName serverId:(NSString *)serverId
           serverName:(NSString *)serverName level:(NSInteger)level;
-- (void) setUserCenterEventHandler:(void (^)(NSString *name, NSDictionary *data))handler;
 @end

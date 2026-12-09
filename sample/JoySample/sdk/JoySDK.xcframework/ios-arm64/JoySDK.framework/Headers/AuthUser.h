@@ -29,7 +29,7 @@
 @property (nonatomic,assign) Login_Status isLoggedIn;
 
 - (NSString *) getName;
-- (void) setNetworkFormString: (NSString *) networkString;
+- (BOOL) setNetworkFormString: (NSString *) networkString;
 @end
 
 @interface ScreenData : NSObject
